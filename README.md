@@ -14,3 +14,7 @@ Halaman kumpulan proyek web Ahmad Syamil Fiddin.
 ## Menambah proyek
 
 Salin satu blok `<a class="card">` di `index.html`, lalu ganti link, judul, deskripsi, dan gambarnya.
+
+## Dashboard internal
+
+Bagian "Dashboard internal" dienkripsi (AES-256-GCM, kunci dari password lewat PBKDF2). Daftarnya hanya terbuka dengan password. Jangan menulis password, nama, atau link dashboard di repo ini.
