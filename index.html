@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proyek Syamil</title>
+<meta name="description" content="Tur 3D perumahan, perancang denah rumah, dan dua game 3D buatan Ahmad Syamil Fiddin.">
+<meta name="theme-color" content="#232326">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Proyek Syamil">
+<meta property="og:description" content="Tur 3D perumahan, perancang denah rumah, dan dua game 3D buatan Ahmad Syamil Fiddin.">
+<meta property="og:url" content="https://syamil-ctrl.github.io/Proyek-AIZ/">
+<meta property="og:image" content="https://syamil-ctrl.github.io/Proyek-AIZ/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23232326'/%3E%3Cpath d='M5 16l6-6 6 6-6 6z' fill='%23f6e46b'/%3E%3Cpath d='M15 16l6-6 6 6-6 6z' fill='none' stroke='%23f6e46b' stroke-width='2.500'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--yel:#f6e46b;--ink:#f2f2ef;--dark:#1c1c1c;--mute:#a3a3a8;--panel:#232326;--card:#323236}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#5d6872;color:var(--ink);font:16px/1.5 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;padding:clamp(16px,4vw,52px) clamp(16px,3vw,40px)}
+.app{max-width:1080px;margin:0 auto;background:var(--panel);border-radius:28px;padding:clamp(20px,3vw,36px);box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+header{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+header svg{width:44px;height:44px;flex:none}
+h1{font-size:clamp(26px,3.500vw,36px);font-weight:800;line-height:1.1;margin:0;margin-right:auto}
+.me{display:flex;align-items:center;gap:12px;text-align:right;font-size:14px;line-height:1.35;color:var(--mute)}
+.me b{display:block;color:var(--ink);font-size:15px}
+.me i{width:46px;height:46px;border-radius:50%;background:var(--yel);color:var(--dark);display:grid;place-items:center;font:800 19px/1 "Plus Jakarta Sans",sans-serif;flex:none}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;gap:8px;min-height:350px;padding:22px;border-radius:22px;overflow:hidden;background:var(--card);color:var(--ink);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 18px 32px -16px rgba(0,0,0,.6)}}
+.card:active{transform:scale(.98)}
+.card:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.yel{background:var(--yel);color:var(--dark)}
+.lav{background:#4a4b7c}
+.pat{background:radial-gradient(circle at 1px 1px,#4a4a50 1px,transparent 1.500px) 0 0/22px 22px,#2e2e32}
+.art{flex:1;display:grid;place-items:center;margin-bottom:6px}
+.art svg{width:100%;height:auto;max-height:220px;display:block}
+.card h2{font-size:21px;font-weight:700;line-height:1.2;margin:0}
+.ft{display:flex;align-items:flex-end;gap:16px}
+.ft p{margin:0;margin-right:auto;align-self:flex-start;font-size:15px;line-height:1.45;opacity:.8}
+.go{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--yel);color:var(--dark)}
+.yel .go{background:var(--dark);color:#fff}
+.go svg{width:17px;height:17px}
+.btn{flex:none;background:var(--yel);color:var(--dark);font-weight:700;font-size:14.500px;border-radius:999px;padding:11px 18px;white-space:nowrap}
+.ph{background:#05070e}
+.ph .art{position:absolute;inset:0 0 84px;margin:0}
+.ph .art svg{height:100%;max-height:none}
+.ph h2{position:relative;margin-top:auto}
+.ph .ft{position:relative}
+.ph .ft p{opacity:.92}
+.ph::after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,#05070e 45%)}
+.ph h2,.ph .ft{z-index:1}
+@media(max-width:700px){
+body{padding:0;background:var(--panel)}
+.app{border-radius:0;box-shadow:none;padding:18px 16px 32px}
+header{gap:10px;margin-bottom:16px}
+header svg{width:34px;height:34px}
+.me span{display:none}.me i{width:40px;height:40px;font-size:17px}
+main{grid-template-columns:minmax(0,1fr);gap:14px}
+.card{min-height:0;padding:18px}
+.art svg{max-height:170px}
+.ph{min-height:320px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16 11 9l7 7-7 7z" fill="#f6e46b"/><path d="M14 16l7-7 7 7-7 7z" fill="none" stroke="#f6e46b" stroke-width="3"/></svg>
+  <h1>Proyek Syamil</h1>
+  <div class="me"><span><b>Ahmad Syamil Fiddin</b>Freshea Green Garden</span><i aria-hidden="true">S</i></div>
+</header>
+<main>
+  <a class="card yel" href="https://keliling-freshea-green-garden.syamilharmony.workers.dev" target="_blank" rel="noopener">
+    <div class="art"><svg viewBox="0 0 300 170" aria-hidden="true">
+        <path d="M20 128 150 70l130 58-130 30z" fill="#e9d55a"/>
+        <path d="M60 132 150 96l90 36-90 22z" fill="#d7c24c"/>
+        <path d="M118 141c20-9 44-12 64-4" stroke="#fff6b8" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="2 12"/>
+        <g><path d="M70 92v30l26 12V104z" fill="#fff"/><path d="M96 104v30l22-10V94z" fill="#ececea"/><path d="M68 93 83 66l15 39z" fill="#2f6b45"/><path d="M83 66 120 80l-2 14-20 11z" fill="#3f8559"/><rect x="77" y="108" width="9" height="16" fill="#3b3b3b"/></g>
+        <g><path d="M138 74v32l30 14V88z" fill="#fff"/><path d="M168 88v32l26-12V76z" fill="#ececea"/><path d="M136 75 153 44l17 45z" fill="#2f6b45"/><path d="M153 44l44 16-3 16-24 13z" fill="#3f8559"/><rect x="146" y="92" width="10" height="17" fill="#3b3b3b"/><rect x="174" y="92" width="12" height="8" fill="#9fc6d6"/></g>
+        <g><path d="M206 100v28l24 11v-28z" fill="#fff"/><path d="M230 111v28l20-9v-28z" fill="#ececea"/><path d="M204 101l14-25 14 36z" fill="#2f6b45"/><path d="M218 76l34 13-2 13-18 10z" fill="#3f8559"/></g>
+        <g fill="#5b9b62"><circle cx="40" cy="118" r="11"/><circle cx="122" cy="132" r="9"/><circle cx="262" cy="122" r="10"/><circle cx="196" cy="66" r="8"/></g>
+        <g fill="#3e7a47"><circle cx="46" cy="122" r="7"/><circle cx="268" cy="126" r="6"/></g>
+        <circle cx="244" cy="34" r="12" fill="#fff6b8"/>
+      </svg></div>
+    <h2>Keliling Freshea Green Garden</h2>
+    <div class="ft"><p>Tur 3D perumahan, lengkap dengan site plan, tipe rumah, dan simulasi KPR.</p><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div>
+  </a>
+  <a class="card pat" href="https://claude.ai/artifact/Tc1zTkWrvCV2DryXvCXWG9" target="_blank" rel="noopener">
+    <div class="art"><svg viewBox="0 0 300 170" aria-hidden="true">
+        <rect x="52" y="14" width="196" height="142" rx="4" fill="#26262a" stroke="#e8e8e4" stroke-width="5"/>
+        <rect x="56" y="18" width="84" height="66" fill="#f6e46b" opacity=".92"/>
+        <g stroke="#e8e8e4" stroke-width="3.5" fill="none"><path d="M140 14v52M140 84v72M52 84h50M120 84h20M140 98h108M196 98v58"/></g>
+        <g stroke="#f6e46b" stroke-width="2" fill="none" stroke-dasharray="3 3"><path d="M102 84a18 18 0 0 1 18-18"/><path d="M140 66a18 18 0 0 1 18 18"/></g>
+        <g class="lb" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="700"><text x="66" y="56" fill="#1c1c1c">K. Tidur</text><text x="162" y="62" fill="#e8e8e4">R. Tamu</text><text x="74" y="126" fill="#e8e8e4">Dapur</text><text x="154" y="132" fill="#e8e8e4">KM</text><text x="208" y="132" fill="#e8e8e4">Teras</text></g>
+        <g stroke="#9a9aa0" stroke-width="1.5"><path d="M52 164h196M52 160v8M248 160v8"/></g>
+      </svg></div>
+    <h2>Rancang Denah Rumah</h2>
+    <div class="ft"><p>Susun sendiri denah rumah langsung dari browser.</p><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div>
+  </a>
+  <a class="card ph" href="https://syamil-ctrl.github.io/Malam-Jumat-di-Freshea/" target="_blank" rel="noopener">
+    <div class="art"><svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1e"/><stop offset=".7" stop-color="#1c2240"/><stop offset="1" stop-color="#2a2236"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e46b" stop-opacity=".35"/><stop offset="1" stop-color="#f6e46b" stop-opacity="0"/></radialGradient>
+          <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff6c4" stop-opacity=".55"/><stop offset="1" stop-color="#fff6c4" stop-opacity="0"/></linearGradient>
+        </defs>
+        <rect width="300" height="300" fill="url(#sky)"/>
+        <circle cx="226" cy="70" r="60" fill="url(#glow)"/>
+        <circle cx="226" cy="70" r="24" fill="#f3eecf"/><circle cx="236" cy="64" r="22" fill="#141a33"/>
+        <g fill="#e9e6d6"><circle cx="112" cy="126" r="1.4"/><circle cx="44" cy="84" r="1"/><circle cx="150" cy="28" r="1.3"/><circle cx="182" cy="110" r="1"/><circle cx="70" cy="104" r="1"/></g>
+        <path d="M0 214 46 178l34 22 44-46 52 48 40-28 84 40v86H0z" fill="#0a0d18"/>
+        <path d="M112 214v-44l26-28 26 28v44z" fill="#05070e"/>
+        <rect x="128" y="186" width="12" height="16" fill="#f6e46b" opacity=".85"/>
+        <path d="M0 300 120 248l22 10L0 300z" fill="url(#beam)"/>
+        <g transform="translate(206 196)"><path d="M10 0c6 0 9 5 9 12v6c4 10 5 26 3 44H-1c-2-18-1-34 3-44v-6C2 5 4 0 10 0z" fill="#e8e5dc"/><path d="M6-6l4 6 4-6" stroke="#e8e5dc" stroke-width="2.5" fill="none"/><path d="M3 22h15M2 42h17" stroke="#b9b6ac" stroke-width="1.6"/><ellipse cx="10" cy="11" rx="5" ry="4" fill="#1a1a1a"/></g>
+        <rect y="230" width="300" height="70" fill="#000" opacity=".35"/>
+      </svg></div>
+    <h2>Malam Jum'at di Freshea</h2>
+    <div class="ft"><p>Game horor di peta 3D Freshea.</p><span class="btn">Main sekarang</span></div>
+  </a>
+  <a class="card lav" href="https://lereng-jawa-mx.alertring16384.chatgpt.site/" target="_blank" rel="noopener">
+    <div class="art"><svg viewBox="0 0 300 170" aria-hidden="true">
+        <path d="M0 118 58 62l34 26 52-62 60 66 34-22 62 52v48H0z" fill="#3d3d43"/>
+        <path d="M144 26l-17 20 11 6 8-7 9 8 8-6z" fill="#e8e8e4"/>
+        <path d="M0 66c26-4 44 8 70 22s46 8 72 22 44 14 70 24 52 10 88 16v20H0z" fill="#f6e46b"/>
+        <path d="M0 84c26-2 44 10 68 22s46 10 72 22 46 12 70 20 54 8 90 12" fill="none" stroke="#cdbb42" stroke-width="3" stroke-dasharray="16 10" stroke-linecap="round"/>
+        <g transform="translate(142 92) rotate(24)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke="#e8e8e4" stroke-width="3.500"><circle r="12"/><circle cx="38" r="12"/></g>
+          <path d="M0 0 13-17h18L38 0M13-17l6 17 12-17M0 0h19M31-17l-3-8h7" stroke="#1c1c1c" stroke-width="7"/><path d="M0 0 13-17h18L38 0M13-17l6 17 12-17M0 0h19M31-17l-3-8h7" stroke="#f6e46b" stroke-width="3"/>
+          <path d="M12-24 26-38l6 13M12-24l11 11-5 12" stroke="#e8e8e4" stroke-width="6"/>
+          <circle cx="31" cy="-47" r="7" fill="#e8e8e4" stroke="none"/><path d="M23-48a8 8 0 0 1 16-1z" fill="#f6e46b" stroke="none"/>
+        </g>
+        <g stroke="#e8e8e4" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M96 58h20M84 70h24M100 82h12"/></g>
+      </svg></div>
+    <h2>Lereng 3D</h2>
+    <div class="ft"><p>Game sepeda gunung menuruni lereng Jawa, sendiri atau duel 1 lawan 1.</p><span class="btn">Main sekarang</span></div>
+  </a>
+</main>
+</div>
+</body>
+</html>
