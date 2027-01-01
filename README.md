@@ -10,6 +10,8 @@ Halaman kumpulan proyek web Ahmad Syamil Fiddin.
 | [Rancang Denah Rumah](https://rancangdenahrumah.netlify.app/) | Menyusun denah rumah di browser |
 | [Malam Jum'at di Freshea](https://syamil-ctrl.github.io/Malam-Jumat-di-Freshea/) | Game horor 3D |
 | [Lereng 3D](https://lereng-jawa-mx.alertring16384.chatgpt.site/) | Game sepeda gunung |
+| [Kantor AI versi Claude](https://claude.ai/artifact/J964wsVJmjvMVqQCy6CDGX) | Enam agen AI untuk tugas FGG (akses terbatas) |
+| [Kantor AI versi ChatGPT](https://kantor-ai-fgg.alertring16384.chatgpt.site) | Versi awal kantor agen AI |
 
 ## Menambah proyek
 
