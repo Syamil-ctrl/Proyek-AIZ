@@ -40,6 +40,11 @@ main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .pat{background:radial-gradient(circle at 1px 1px,#4a4a50 1px,transparent 1.500px) 0 0/22px 22px,#2e2e32}
 .art{flex:1;display:grid;place-items:center;margin-bottom:6px}
 .art svg{width:100%;height:auto;max-height:220px;display:block}
+.full{color:inherit;text-decoration:none}.full::after{content:"";position:absolute;inset:0;border-radius:22px}
+.full:focus-visible{outline:0}.full:focus-visible::after{outline:3px solid var(--ink);outline-offset:-3px}
+.kg{position:absolute;z-index:1;top:22px;left:22px;width:165px;border-radius:12px}
+@media(max-width:700px){.card.lav{padding-top:74px}.kg{top:18px;left:18px}}
+.kg img{display:block;width:100%;height:auto}
 .card h2{font-size:21px;font-weight:700;line-height:1.2;margin:0}
 .ft{display:flex;align-items:flex-end;gap:16px}
 .ft p{margin:0;margin-right:auto;align-self:flex-start;font-size:15px;line-height:1.45;opacity:.8}
@@ -171,7 +176,7 @@ section{margin-top:26px}
     <h2>Malam Jum'at di Freshea</h2>
     <div class="ft"><p>Game horor di peta 3D Freshea.</p><span class="btn">Main sekarang</span></div>
   </a>
-  <a class="card lav" href="https://lereng-jawa-mx.alertring16384.chatgpt.site/" target="_blank" rel="noopener">
+  <div class="card lav">
     <div class="art"><svg viewBox="0 0 300 170" aria-hidden="true">
         <path d="M0 118 58 62l34 26 52-62 60 66 34-22 62 52v48H0z" fill="#3d3d43"/>
         <path d="M144 26l-17 20 11 6 8-7 9 8 8-6z" fill="#e8e8e4"/>
@@ -185,9 +190,10 @@ section{margin-top:26px}
         </g>
         <g stroke="#e8e8e4" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M96 58h20M84 70h24M100 82h12"/></g>
       </svg></div>
-    <h2>Lereng 3D</h2>
+    <h2><a class="full" href="https://lereng-jawa-mx.alertring16384.chatgpt.site/" target="_blank" rel="noopener">Lereng 3D</a></h2>
     <div class="ft"><p>Game sepeda gunung menuruni lereng Jawa, sendiri atau duel 1 lawan 1.</p><span class="btn">Main sekarang</span></div>
-  </a>
+    <a class="kg" href="https://kamusgame.id/game/lereng-3d" target="_blank" rel="noopener"><img src="kamus-game-badge.png" alt="Lereng 3D ada di Kamus Game" width="220" height="64"></a>
+  </div>
   <a class="card" href="https://claude.ai/artifact/J964wsVJmjvMVqQCy6CDGX" target="_blank" rel="noopener">
     <div class="art"><svg viewBox="0 0 300 170" aria-hidden="true">
         <path d="M150 30 296 96 150 162 4 96z" fill="#45454c"/><path d="M4 96v6l146 66v-6zM296 96v6l-146 66v-6z" fill="#26262a"/><path d="M77 63l146 66M223 63 77 129" stroke="#54545c" stroke-width="1.500"/>
